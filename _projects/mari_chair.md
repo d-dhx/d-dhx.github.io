@@ -5,6 +5,7 @@ description: Building Enzo Mari's Sedia, studied through axonometric and movemen
 img: assets/img/projects/mari_chair/thumb_axonometric.jpg
 thumb: assets/img/arts_thumbs/mari-chair.webp
 importance: 1
+arts_order: 3
 category: 3D
 ---
 

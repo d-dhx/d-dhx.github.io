@@ -6,6 +6,7 @@ img: /assets/img/projects/film/film02.jpg
 thumb: assets/img/arts_thumbs/fuzzy.webp
 thumb_position: right center
 importance: 5
+arts_order: 6
 category: 2D
 ---
 

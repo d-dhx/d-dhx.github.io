@@ -5,6 +5,7 @@ description: Architectural freehand drawings emphasize the use of perspective to
 img: assets/img/projects/drawing/drawing_1.png
 thumb: assets/img/arts_thumbs/perspective.webp
 importance: 2
+arts_order: 2
 category: 2D
 giscus_comments: false
 ---

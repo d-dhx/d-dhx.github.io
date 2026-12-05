@@ -5,6 +5,7 @@ description: Watercolor drawings showcase
 img: assets/img/projects/water_color/2.png
 thumb: assets/img/arts_thumbs/watercolor.webp
 importance: 3
+arts_order: 4
 category: 2D
 related_publications: false
 ---
